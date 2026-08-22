@@ -1,0 +1,8 @@
+flask
+flask-cors
+pdfplumber
+python-docx
+Pillow
+pytesseract
+requests
+python-dotenv
